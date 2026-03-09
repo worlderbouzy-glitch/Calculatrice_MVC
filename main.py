@@ -13,3 +13,10 @@ if __name__ == "__main__":
     view = CalculatorView(controller)
     controller.view = view
     view.mainloop()
+
+
+    #BOUZY Worlder
+    #Blan Dukens
+    #CELICUS Stravensky
+    #George Juvens
+    #Amazan Dave 

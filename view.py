@@ -1,7 +1,3 @@
-
-
-
-
 import customtkinter as ctk
 
 
